@@ -1,0 +1,38 @@
+JAVA BASICS
+
+Java is a class-based, object-oriented programming language. Java source code is compiled into bytecode, which runs on the Java Virtual Machine (JVM).
+
+VARIABLES AND TYPES
+Java is statically typed. A variable must be declared with a type.
+Examples:
+int age = 21;
+double price = 19.99;
+String name = "Anmol";
+boolean active = true;
+
+CONDITIONALS
+An if-else statement selects a block of code based on a boolean condition.
+Example:
+if (age >= 18) {
+    System.out.println("Adult");
+} else {
+    System.out.println("Minor");
+}
+
+ARRAYS
+An array stores a fixed number of values of the same type. Array indexes start at zero.
+Example:
+int[] numbers = {10, 20, 30};
+System.out.println(numbers[0]);
+
+METHODS
+A method is a named block of code defined inside a class. Methods can accept parameters and return values.
+
+OBJECT-ORIENTED PROGRAMMING
+A class defines fields and methods. An object is an instance of a class.
+Encapsulation groups data and methods while controlling access to internal state.
+Inheritance allows a class to derive properties and behavior from another class.
+Polymorphism allows a common interface to represent different implementations.
+
+EXCEPTIONS
+Java uses exceptions to represent errors or unusual conditions. try, catch, and finally are commonly used for exception handling.

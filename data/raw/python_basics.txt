@@ -1,0 +1,41 @@
+PYTHON BASICS
+
+Python is a high-level, interpreted programming language. It is commonly used for automation, web development, data analysis, artificial intelligence, and scripting.
+
+VARIABLES
+A variable is a name that refers to a value.
+Example:
+name = "Anmol"
+age = 21
+
+DATA TYPES
+Common built-in data types include:
+- int: whole numbers, such as 10
+- float: decimal numbers, such as 3.14
+- str: text, such as "hello"
+- bool: True or False
+- list: an ordered, mutable collection
+- tuple: an ordered, immutable collection
+- dict: a collection of key-value pairs
+- set: a collection of unique values
+
+CONDITIONALS
+An if statement runs a block when its condition is true.
+Example:
+age = 18
+if age >= 18:
+    print("Adult")
+else:
+    print("Minor")
+
+LOOPS
+A for loop iterates over a sequence. A while loop repeats while a condition remains true.
+
+FUNCTIONS
+A function is a reusable block of code. It can accept parameters and return a value.
+Example:
+def add(a, b):
+    return a + b
+
+EXCEPTION HANDLING
+try and except blocks allow a program to handle runtime errors without immediately terminating.

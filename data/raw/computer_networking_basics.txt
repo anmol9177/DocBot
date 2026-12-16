@@ -1,0 +1,27 @@
+COMPUTER NETWORKING BASICS
+
+A computer network is a group of connected devices that exchange data and share resources.
+
+IP ADDRESS
+An IP address identifies a device or network interface using the Internet Protocol. IPv4 addresses use 32 bits. IPv6 addresses use 128 bits.
+
+DNS
+The Domain Name System translates human-readable domain names into IP addresses used by networked systems.
+
+HTTP AND HTTPS
+HTTP is an application-layer protocol used for transferring web resources. HTTPS is HTTP protected by TLS, which provides encryption and authentication.
+
+TCP
+Transmission Control Protocol provides a reliable, ordered byte stream between applications. It uses acknowledgements and retransmission to help deliver data reliably.
+
+UDP
+User Datagram Protocol sends datagrams without providing TCP-style delivery guarantees or ordering. It is useful when low overhead or timeliness is important.
+
+ROUTER
+A router forwards packets between networks using network-layer addressing and routing information.
+
+SWITCH
+A network switch commonly forwards Ethernet frames within a local area network using MAC addresses.
+
+CLIENT AND SERVER
+A client requests a service or resource. A server provides that service or resource, often over a network.

@@ -1,0 +1,47 @@
+SQL BASICS
+
+SQL stands for Structured Query Language. It is used to define, query, and modify data in relational database systems.
+
+TABLES
+A relational database stores data in tables. A table contains rows and columns. Each row represents a record, and each column represents an attribute.
+
+SELECT
+The SELECT statement retrieves data.
+Example:
+SELECT name, age
+FROM students;
+
+WHERE
+The WHERE clause filters rows.
+Example:
+SELECT *
+FROM students
+WHERE age >= 18;
+
+INSERT
+The INSERT statement adds rows.
+Example:
+INSERT INTO students (name, age)
+VALUES ('Asha', 20);
+
+UPDATE
+The UPDATE statement changes existing rows. A WHERE clause is usually needed to avoid changing every row.
+Example:
+UPDATE students
+SET age = 21
+WHERE name = 'Asha';
+
+DELETE
+The DELETE statement removes rows matching a condition.
+Example:
+DELETE FROM students
+WHERE name = 'Asha';
+
+JOINS
+A JOIN combines related rows from two or more tables. An INNER JOIN returns rows with matching values in both tables. A LEFT JOIN returns all rows from the left table and matching rows from the right table when available.
+
+PRIMARY KEY
+A primary key uniquely identifies each row in a table.
+
+FOREIGN KEY
+A foreign key references a key in another table and helps maintain referential integrity.

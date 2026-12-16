@@ -1,0 +1,33 @@
+HTML AND CSS BASICS
+
+HTML (HyperText Markup Language) describes the structure and content of a web page. CSS (Cascading Style Sheets) controls how that content is presented.
+
+HTML ELEMENTS
+An HTML element commonly consists of an opening tag, content, and a closing tag.
+Example:
+<h1>Welcome</h1>
+<p>This is a paragraph.</p>
+
+ATTRIBUTES
+Attributes provide additional information about an element.
+Example:
+<a href="https://example.com">Visit example</a>
+
+DOCUMENT STRUCTURE
+A basic HTML document contains a doctype declaration, html element, head element, and body element.
+
+CSS SELECTORS
+A type selector targets elements by tag name. A class selector begins with a dot. An ID selector begins with a hash symbol.
+Examples:
+p { color: navy; }
+.card { padding: 16px; }
+#header { background: white; }
+
+THE BOX MODEL
+The CSS box model consists of content, padding, border, and margin. These layers affect the size and spacing of elements.
+
+FLEXBOX
+Flexbox is a CSS layout system for arranging items along a row or column. Common properties include display: flex, justify-content, and align-items.
+
+RESPONSIVE DESIGN
+Responsive design adapts a layout to different screen sizes. CSS media queries apply styles when specified conditions, such as viewport width, are met.
